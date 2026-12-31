@@ -1,0 +1,27 @@
+# Dependencies / build output
+node_modules/
+dist/
+build/
+.vite/
+
+# Environment & credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# IDE / OS caches
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs & temporary files
+*.log
+*.tmp
+*.bak
+~$*

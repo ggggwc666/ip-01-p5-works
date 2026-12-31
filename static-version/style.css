@@ -1,0 +1,14 @@
+/* 静止版：白底、画布贴左上，方便直接截图或导出 */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+}
+
+main {
+  line-height: 0;
+}
+
+canvas {
+  display: block;
+}
